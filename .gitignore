@@ -1,0 +1,16 @@
+# Maven build output
+target/
+
+# TestNG / Cucumber / Extent reports
+test-output/
+reports/
+
+# IDE stuff
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+
+# Logs
+*.log
