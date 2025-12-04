@@ -1,16 +1,15 @@
-# Maven build output
 target/
-
-# TestNG / Cucumber / Extent reports
 test-output/
 reports/
-
-# IDE stuff
-.settings/
-.classpath
-.project
+screenshots/
+*.log
+*.class
+*.tmp
+drivers/
+*.exe
 .idea/
 *.iml
-
-# Logs
-*.log
+.project
+.classpath
+.settings/
+.DS_Store
