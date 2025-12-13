@@ -64,6 +64,10 @@ public class guiElements {
 	}
 	public void DummyTestAddedforGitTesting()
 	{
-		
+		System.out.println("Android");
+		System.out.println("iOS");
+		System.out.println("Blackberry");
+		System.out.println("Nokia");
+		System.out.println("Lava");
 	}
 }
