@@ -62,4 +62,8 @@ public class guiElements {
 		select.selectByIndex(1);
 		select.selectByValue("green");
 	}
+	public void DummyTestAddedforGitTesting()
+	{
+		
+	}
 }
