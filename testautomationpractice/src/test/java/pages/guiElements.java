@@ -64,6 +64,6 @@ public class guiElements {
 	}
 	public void DummyTestAddedforGitTesting()
 	{
-		
+		System.out.println("Test Asian Guy");
 	}
 }
